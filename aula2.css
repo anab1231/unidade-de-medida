@@ -1,0 +1,64 @@
+/* DEFINE A BASE GLOBAL DE CONFIGURAÇÃO  */
+/* NAO fazer mais a ultilizacao do body e sim chama o global */
+*{
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+color: rgb(255, 255, 255);
+background-color: rgba(12, 12, 80, 0.438);
+margin: 0; /*zerando a mangem no html*/
+padding: 0;/*zerando preenchimento do html deixando sem espaçamento em volta */
+
+}
+.cabecalho{
+
+background-color: #020f59;/*cor de fundo header*/
+text-align: center;/*alinhamento do texto*/
+padding: 2rem;/* 2rem = 32px */
+
+
+
+}
+
+.batman{
+
+background-image: url(imagem/pexels-pixabay-206359.jpg);/*inserindo a imagem*/
+background-position: end;/*posicionamento da img */
+background-size: cover;/*preencimento total da img */
+background-repeat: no-repeat;/*não repitir a img*/
+background-attachment: fixed;/*posicionamento fixo da img*/
+padding: 19rem;/*unidade de media responsiva*/
+
+
+
+}
+.container{
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 1.5rem;/*poderiamos usar 20px*/
+padding: 2rem;/*2rem / 32px*/
+flex-wrap:wrap /*utilizando para quebra das caixas caso seja necessario*/ 
+
+
+
+
+}
+/* aqui estamos alterando /estilizando as div */
+.caixa {
+background-color: #020f59;/**/
+color:white ;/*cor da letra*/
+font-size: 1.2rem;/*largura de todas as caixas em porcentagem */
+width: 25px;/*tamanho da caixa*/
+height: 20rem;/*largura da caixa */
+box-shadow: 10px 10px 20px   #121e5e;/**/
+border-radius: 10px;/**/
+min-width: 300px;/*evita que fique muito pequeno*/
+}
+.rodape{
+background-color: #020f59;
+color: rgb(245, 237, 237);
+text-align: center;
+padding: 1rem;
+font-size: 1.1rem;
+
+
+}
