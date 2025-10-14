@@ -2,7 +2,7 @@
 /* NAO fazer mais a ultilizacao do body e sim chama o global */
 * {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-    color: rgb(255, 255, 255);
+    color: rgb(255, 253, 253);
     background-color: rgba(12, 12, 80, 0.438);
     margin: 0;
     /*zerando a mangem no html*/
@@ -43,10 +43,17 @@
     /*não repitir a img*/
     background-attachment: fixed;
     /*posicionamento fixo da img*/
-    padding: 19rem;
+    padding: 14rem; 
     /*unidade de media responsiva*/
 
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
 
+}
+.div-slogan{
+
+    min-width: 400px;
 
 }
 
@@ -60,9 +67,6 @@
     /*2rem / 32px*/
     flex-wrap: wrap
         /*utilizando para quebra das caixas caso seja necessario*/
-
-
-
 
 }
 
@@ -79,10 +83,11 @@
     /*tamanho da caixa*/
     height: 25rem;
     /*largura da caixa */
-    box-shadow: 10px 10px 20px #121e5e;
-    /**/
-    border-radius: 10px;
-    /**/
+
+    /*box-shadow: 10px 10px 20px #121e5e;*/
+    
+    /*border-radius: 10px;*/
+    
     min-width: 300px;
     /*evita que fique muito pequeno*/
 
@@ -92,7 +97,9 @@
     text-align: center;
     flex-direction: column;
     gap: 8px;
+    padding: 1.0rem;
 }
+
 h1{
 color: rgb(255, 174, 0);
   font-family: "Bungee Spice", sans-serif;
@@ -107,54 +114,102 @@ color: rgb(255, 174, 0);
 }
 
 h2 {
-    font-size: 1.8rem;
+    font-size: 1.5rem;
     color: rgb(255, 174, 0);
 }
 
 #texto-01 {
-    font-size: 1rem;
+    font-size: 1.1rem;
 }
 
 .img-02 {
     width: 60%;
     height: 12rem;
+  
 }
 
 #texto-02 {
 
-    font-size: 1rem;
+    font-size: 1.1rem;
 }
 
 
 .img-03 {
-    width: 60%;
-    height: 12rem;
+
+    width: 50%;
+    height: 12rem; 
 }
 
 #texto-03 {
-    font-size: 1rem;
+    font-size: 1.2rem;
+
 }
+#text0-04{
+
+font-size: 1.5rem;
+min-width: 60px;
+color: #ec540e;
+margin-bottom: 80px;
+
+
+}
+.painel-02{
+
+background-image: url(imagem/pexels-armin-rimoldi-5553926.jpg);
+ background-position: end;
+background-size: cover;
+background-repeat: no-repeat;
+padding: 14rem;
+display: flex; 
+align-items: center;
+justify-content: center;
+text-align: center;
+min-height: 300px;
+
+  
+
+
+
+}
+.div-painel02{
+
+min-width: 300px;
+
+
+
+}
+
 
 h3 {
     font-size: 2rem;
     color: rgb(255, 174, 0);
 }
 
+
+
 #texto-1{
     font-size: 1.2rem;
-    line-height: 1.2rem;
+    line-height: 1.3rem;
+    margin-top: 80px;
+    margin-bottom: 50px;
 }
 
 #h3-02{
     font-size: 2.2rem;
 }
+
 #texto-2{
     font-size: 1.4rem;
-    line-height: 1.2rem;
+    line-height: 1.4rem;
+    margin-top: 20px;
+    margin-bottom: 40px;
 }
+
 #texto-03 {
     font-size: 1.2rem;
-    line-height: 1.2rem;
+    line-height: 1.3rem;
+    margin-top: 80px;
+    margin-bottom: 40px;
 }
 
 .button {
@@ -180,6 +235,20 @@ h3 {
   box-shadow: none;
   opacity: 80%;
 }
+
+
+.ultima-img{
+    border-radius: 160px;
+    width: 300px;
+    height: 300px;
+}
+
+.ultima-sessao {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 
 
 
