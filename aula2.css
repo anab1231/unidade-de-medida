@@ -3,23 +3,23 @@
 * {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     color: rgb(255, 253, 253);
-    background-color: rgba(12, 12, 80, 0.438);
     margin: 0;
     /*zerando a mangem no html*/
     padding: 0;
     /*zerando preenchimento do html deixando sem espaçamento em volta */
+}
 
+body{
+    background-color: #162786;
 }
 
 .cabecalho {
-
     background-color: #020f59;
     /*cor de fundo header*/
     text-align: center;
     /*alinhamento do texto*/
     padding: 2rem;
     /* 2rem = 32px */
-
     position: sticky;
     /*posicionamento do header */
     left: 0;
@@ -62,12 +62,8 @@
     align-items: center;
     justify-content: center;
     gap: 1.5rem;
-    /*poderiamos usar 20px*/
     padding: 2rem;
-    /*2rem / 32px*/
-    flex-wrap: wrap
-        /*utilizando para quebra das caixas caso seja necessario*/
-
+    flex-wrap: wrap;
 }
 
 /* aqui estamos alterando /estilizando as div */
@@ -98,7 +94,18 @@
     flex-direction: column;
     gap: 8px;
     padding: 1.0rem;
+    border-radius: 10px;
 }
+.caixa :hover{
+
+    transition: 0.8s;
+    color: rgb(248, 252, 255);
+    border: #162786;
+    box-shadow:10px 10px 20px  #162786;
+
+}
+
+
 
 h1{
 color: rgb(255, 174, 0);
@@ -109,7 +116,7 @@ color: rgb(255, 174, 0);
 }
 
 .img-01 {
-    width: 60%;
+    width: 54%;
     height: 12rem;
 }
 
@@ -117,13 +124,18 @@ h2 {
     font-size: 1.5rem;
     color: rgb(255, 174, 0);
 }
+#texto-painel{
+color: #0d09fa;
+font-size: 2rem;
 
+}
+/* primeiras divs */
 #texto-01 {
     font-size: 1.1rem;
 }
 
 .img-02 {
-    width: 60%;
+    width: 64%;
     height: 12rem;
   
 }
@@ -133,28 +145,33 @@ h2 {
     font-size: 1.1rem;
 }
 
-
 .img-03 {
-
-    width: 50%;
-    height: 12rem; 
+  width: 60%;
+  height: 10rem;
+  margin-bottom: 0; 
 }
 
 #texto-03 {
-    font-size: 1.2rem;
-
+  margin-top: 0; 
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
-#text0-04{
+/* --------------------------- */
+/* segundo painel  */
+#h2-caixa03{
+    margin-bottom: 30px;
+}
 
+#text0-04{
 font-size: 1.5rem;
 min-width: 60px;
 color: #ec540e;
 margin-bottom: 80px;
-
-
 }
-.painel-02{
 
+.painel-02{
 background-image: url(imagem/pexels-armin-rimoldi-5553926.jpg);
  background-position: end;
 background-size: cover;
@@ -165,26 +182,20 @@ align-items: center;
 justify-content: center;
 text-align: center;
 min-height: 300px;
-
-  
-
-
-
 }
+
 .div-painel02{
 
 min-width: 300px;
 
-
-
 }
+/* --------------------------------------------- */
 
 
 h3 {
-    font-size: 2rem;
+    font-size: 2.4rem;
     color: rgb(255, 174, 0);
 }
-
 
 
 #texto-1{
@@ -205,7 +216,7 @@ h3 {
     margin-bottom: 40px;
 }
 
-#texto-03 {
+#texto-03{
     font-size: 1.2rem;
     line-height: 1.3rem;
     margin-top: 80px;
@@ -236,70 +247,54 @@ h3 {
   opacity: 80%;
 }
 
-
 .ultima-img{
     border-radius: 160px;
-    width: 300px;
-    height: 300px;
+    width: 14rem;
+    height: 14rem;
 }
 
 .ultima-sessao {
     display: flex;
     justify-content: center;
     align-items: center;
+    flex-direction: column;
+    width: 100%;
+    height: 20rem;
+    font-size: 2rem;
+    min-width: 100px;
+    min-height: 800px;
+
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+.imgs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 18px;
+    gap: 20px;
+    
+    flex-wrap: wrap;
+    
+}
 
 
 .rodape {
     background-color: #020f59;
     color: rgb(245, 237, 237);
     text-align: center;
-    padding: 1rem;
-    font-size: 1.1rem;
+    width: 100%;
+    height: 8rem;
+}
+
+.rodape p {
+  color: rgb(255, 174, 0);
+  font-family: "Bungee Spice", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2rem;
+}
+
+.icons{ 
+    font-size: 1.6rem;
+    
 }
